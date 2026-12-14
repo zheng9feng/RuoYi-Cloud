@@ -9,7 +9,7 @@ usage() {
 
 # copy sql
 echo "begin copy sql "
-cp ../sql/ry_20260417.sql ./mysql/db
+cp ../sql/ry_20261117.sql ./mysql/db
 cp ../sql/ry_config_20260918.sql ./mysql/db
 
 # copy html
